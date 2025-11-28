@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penjumlahan Dua Bilangan</title>
+</head>
+<body>
+
+<div class="card">
+    <h2>Penjumlahan Dua Bilangan</h2>
+
+    <input type="number" id="angka1" placeholder="Bilangan pertama">
+    <input type="number" id="angka2" placeholder="Bilangan kedua">
+
+    <button onclick="jumlah()">Hitung</button>
+
+    <div id="hasil"></div>
+</div>
+
+<script>
+function jumlah() {
+    const a = parseFloat(document.getElementById("angka1").value);
+    const b = parseFloat(document.getElementById("angka2").value);
+
+    if (isNaN(a) || isNaN(b)) {
+        alert("Masukkan kedua bilangan dengan benar!");
+        return;
+    }
+
+    const total = a + b;
+    document.getElementById("hasil").innerHTML = "Hasil: " + total;
+}
+</script>
+
+</body>
+</html>
